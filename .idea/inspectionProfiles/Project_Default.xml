@@ -1,0 +1,43 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="Annotator" enabled="false" level="ERROR" enabled_by_default="false" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="ignoredPackages">
+        <list>
+          <option value="urllib3" />
+          <option value="selenium" />
+          <option value="Appium-Python-Client" />
+          <option value="Pillow" />
+          <option value="pytest" />
+          <option value="pywin32" />
+          <option value="pytest-html" />
+          <option value="allure-pytest" />
+          <option value="pytest-timeout" />
+          <option value="flaky" />
+          <option value="requests" />
+          <option value="webdriver-manager" />
+          <option value="jenkinsapi" />
+          <option value="pySmartDL" />
+          <option value="pyautogui" />
+          <option value="psutil" />
+          <option value="pytest-check" />
+          <option value="windows_tools" />
+          <option value="wmi" />
+          <option value="pywinauto" />
+          <option value="dictdiffer" />
+          <option value="opencv-python" />
+          <option value="jsonschema" />
+          <option value="matplotlib" />
+          <option value="locust" />
+          <option value="openai" />
+          <option value="numpy" />
+          <option value="jiwer" />
+          <option value="scikit-image" />
+          <option value="llama-stack-client" />
+          <option value="fire" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>

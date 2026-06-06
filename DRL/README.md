@@ -240,19 +240,28 @@ As per assignment requirements:
 
 ## Team Contribution
 
+### Team Members
+| Name | Email | ID |
+|------|-------|-----|
+| Darshan L S | 2025aa05828@wilp.bits-pilani.ac.in | 2025aa05828 |
+| RANJITA PATEL | 2025ab05117@wilp.bits-pilani.ac.in | 2025ab05117 |
+| SAIKAT KUMAR MALLICK | 2025aa05556@wilp.bits-pilani.ac.in | 2025aa05556 |
+| SPOORTHY N KUMAR | 2025ab05027@wilp.bits-pilani.ac.in | 2025ab05027 |
+| SIHAAM S | 2025aa05354@wilp.bits-pilani.ac.in | 2025aa05354 |
+
 ### MAB Solution
 | Member | Responsibility |
 |--------|----------------|
-| Member 1 | Task 1 — Dataset Design and Environment Setup |
-| Member 2 | Task 2 — Immediate Exploitation (Greedy) Strategy |
-| Member 3 | Task 3 — Epsilon-Greedy Controlled Clinical Trial |
-| Member 4 | Task 4 — UCB1 Confidence-Based Strategy + Task 5 Comparative Analysis |
+| Darshan L S | Task 1 — Dataset Design and Environment Setup |
+| RANJITA PATEL | Task 2 — Immediate Exploitation (Greedy) Strategy |
+| SAIKAT KUMAR MALLICK | Task 3 — Epsilon-Greedy Controlled Clinical Trial |
+| SPOORTHY N KUMAR | Task 4 — UCB1 Confidence-Based Strategy + Task 5 Comparative Analysis |
 
 ### DP Solution
 | Member | Responsibility |
 |--------|----------------|
-| Member 1 | Section 1 — Custom Environment Design and State/Action Representation |
-| Member 2 | Section 2 — Value Iteration Implementation and Convergence Analysis |
-| Member 3 | Section 3 — Policy Visualisation and Trajectory Analysis |
-| Member 4 | Section 4 — State-Value Analysis + Section 5 — DP Scalability Discussion |
+| Darshan L S | Section 1 — Custom Environment Design and State/Action Representation |
+| RANJITA PATEL | Section 2 — Value Iteration Implementation and Convergence Analysis |
+| SAIKAT KUMAR MALLICK | Section 3 — Policy Visualisation and Trajectory Analysis |
+| SPOORTHY N KUMAR | Section 4 — State-Value Analysis + Section 5 — DP Scalability Discussion |
 
